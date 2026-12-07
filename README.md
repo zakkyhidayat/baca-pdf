@@ -8,6 +8,12 @@
 
 <p align="center">A small, quick PDF reader for Windows 11, with tabs, annotations, forms and signatures.</p>
 
+<p align="center">
+  <a href="https://zakkyhidayat.github.io/baca-pdf/">Website</a>
+  &middot;
+  <a href="https://github.com/zakkyhidayat/baca-pdf/releases/latest">Download</a>
+</p>
+
 Baca PDF opens your PDFs in tabs, lets you search and highlight, write notes on the pages, fill in forms and sign. It renders pages with PDFium and draws its own interface with Slint, so it feels like a Windows 11 app, has a touch layout for tablets, and stays light on memory. On a 138-page illustrated report it uses about 40 MB after opening, stays under 90 MB while scrolling from the first page to the last, and stays under 100 MB at 800% zoom.
 
 ## About the name
